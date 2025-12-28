@@ -1,0 +1,22 @@
+# HashMap Implementation in C++
+
+## Overview
+This project implements a custom HashMap data structure from scratch using C++.
+Collision handling is done using Separate Chaining with Linked Lists.
+
+## Features
+- Insert key-value pairs
+- Retrieve values using keys
+- Delete key-value pairs
+- Handle collisions
+- Display complete hash table
+
+## Files
+- hashmap.h : Class definition
+- hashmap.cpp : Implementation
+- main.cpp : Driver code
+
+## How to Compile & Run
+```bash
+g++ main.cpp hashmap.cpp -o hashmap
+./hashmap
